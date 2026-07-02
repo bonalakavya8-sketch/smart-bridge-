@@ -1,0 +1,8 @@
+{
+  "name": "AI Debt Relief & Financial Recovery",
+  "description": "An intelligent financial platform for managing loans, assessing financial health, getting AI-powered debt settlement recommendations, and generating professional negotiation letters with Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

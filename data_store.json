@@ -1,0 +1,102 @@
+{
+  "users": [
+    {
+      "id": "99d54df9-8661-4d0d-adf6-d3a5a95b15da",
+      "name": "Demo User",
+      "email": "demo@example.com",
+      "passwordHash": "646e9883abad3c580a20d917f31142513a135a26bfd1fc6b4b9e4b24c26ddd86ae57053903401b14477ed1320771e35cf64b009a42a5c395236432dcf1d0bd5c",
+      "salt": "7a1f9cbfbcd6ce2b14bff7ae15704443",
+      "monthlyIncome": 6500,
+      "necessaryExpenses": 2800,
+      "otherObligations": 400,
+      "createdAt": "2026-07-02T16:23:55.616Z"
+    },
+    {
+      "id": "d4e841c5-28e5-46c4-b571-3d206254a0c6",
+      "name": "Kavya Bonala",
+      "email": "bonalakavya8@gmail.com",
+      "passwordHash": "6cc8de894e3d7f78a52cd579f83e1c2daa7bfec0f15a52d4e214faff1b4fa88b06c438bbdd9603860bb64364a076b87461660d5a04a60203df52d985239de08f",
+      "salt": "deea27b95c690e074beec012993fbdeb",
+      "monthlyIncome": 6500,
+      "necessaryExpenses": 2800,
+      "otherObligations": 400,
+      "createdAt": "2026-07-02T16:23:55.616Z"
+    }
+  ],
+  "loans": [
+    {
+      "id": "ffd71af1-f867-4f0e-8b62-13da6af73e48",
+      "userId": "99d54df9-8661-4d0d-adf6-d3a5a95b15da",
+      "lenderName": "Horizon Credit Union",
+      "originalAmount": 15000,
+      "outstandingBalance": 12450,
+      "interestRate": 14.5,
+      "monthlyEMI": 350,
+      "overdueMonths": 3,
+      "status": "active",
+      "createdAt": "2026-07-02T16:23:55.616Z"
+    },
+    {
+      "id": "69e33705-a267-49cd-bae9-ae9e158e2148",
+      "userId": "99d54df9-8661-4d0d-adf6-d3a5a95b15da",
+      "lenderName": "Beacon Personal Finance",
+      "originalAmount": 5000,
+      "outstandingBalance": 4200,
+      "interestRate": 18.2,
+      "monthlyEMI": 180,
+      "overdueMonths": 5,
+      "status": "negotiating",
+      "createdAt": "2026-07-02T16:23:55.616Z"
+    },
+    {
+      "id": "e0229fee-1ce0-43ae-8264-b946209aa35e",
+      "userId": "d4e841c5-28e5-46c4-b571-3d206254a0c6",
+      "lenderName": "Horizon Credit Union",
+      "originalAmount": 15000,
+      "outstandingBalance": 12450,
+      "interestRate": 14.5,
+      "monthlyEMI": 350,
+      "overdueMonths": 3,
+      "status": "active",
+      "createdAt": "2026-07-02T16:23:55.616Z"
+    },
+    {
+      "id": "361f2560-1482-473f-9f7d-81d1af1a854d",
+      "userId": "d4e841c5-28e5-46c4-b571-3d206254a0c6",
+      "lenderName": "Beacon Personal Finance",
+      "originalAmount": 5000,
+      "outstandingBalance": 4200,
+      "interestRate": 18.2,
+      "monthlyEMI": 180,
+      "overdueMonths": 5,
+      "status": "negotiating",
+      "createdAt": "2026-07-02T16:23:55.616Z"
+    }
+  ],
+  "negotiationLogs": [
+    {
+      "id": "9a1ac7b0-afce-4bd3-9c3f-4830e30c33af",
+      "userId": "d4e841c5-28e5-46c4-b571-3d206254a0c6",
+      "loanId": "e0229fee-1ce0-43ae-8264-b946209aa35e",
+      "lenderName": "Horizon Credit Union",
+      "documentType": "email",
+      "subject": "PROPOSAL FOR DEBT SETTLEMENT WITHOUT PREJUDICE: Account Ref: Kavya Bonala (Balance: $12,450)",
+      "content": "Dear Horizon Credit Union Loss Mitigation and Recovery Department,\n\nI am writing to you in good faith regarding my outstanding account with Horizon Credit Union, which currently carries a balance of $12,450.00 and is approximately three months past due. Over the past several months, my financial situation has severely deteriorated due to a sudden and severe medical emergency. This unexpected event has resulted in exorbitant, ongoing medical bills that have completely depleted my savings and heavily compromised my ability to maintain my regular debt obligations.\n\nBecause of this acute financial hardship, I am unable to service the debt under its original terms, especially given the accruing 14.5% interest rate. In an effort to resolve this liability amicably and avoid bankruptcy, I am presenting this formal settlement proposal without prejudice and without admitting liability.\n\nI propose a one-time, lump-sum payment of $6,225.00 as a full and final settlement of the entire $12,450.00 balance. If accepted, I can guarantee the delivery of these funds within fourteen (14) business days of receiving your signed, written settlement agreement confirming that this payment will satisfy the debt in full and that my credit report will be updated to reflect \"settled in full\" or \"paid in full\".\n\nI deeply value my relationship with Horizon Credit Union and hope we can reach a mutually beneficial agreement. Please review my proposal and provide your response in writing to bonalakavya8@gmail.com. Thank you for your time, understanding, and cooperation during this challenging period.\n\nSincerely,\nKavya Bonala\nbonalakavya8@gmail.com",
+      "date": "2026-07-02T16:31:39.390Z",
+      "status": "draft"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "a9ac1e1e-0af4-4ce4-8758-33bab73fa7cb",
+      "userId": "99d54df9-8661-4d0d-adf6-d3a5a95b15da",
+      "loanId": "ffd71af1-f867-4f0e-8b62-13da6af73e48",
+      "strategy": "payment_plan_restructure",
+      "expectedSettlementAmount": 11000,
+      "debtStressLevel": "medium",
+      "emiToIncomeRatio": 8.15,
+      "monthlySurplus": 3170,
+      "date": "2026-07-02T16:31:22.878Z"
+    }
+  ]
+}
